@@ -1,7 +1,9 @@
 # inaitlab Homebrew tap
 
 ```bash
-brew install --cask inaitlab/tap/wifi-lanes
+brew tap inaitlab/tap
+brew trust inaitlab/tap        # newer Homebrew asks you to trust third-party taps once
+brew install --cask wifi-lanes
 ```
 
 | Cask | App |
