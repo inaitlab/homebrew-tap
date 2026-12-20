@@ -1,6 +1,6 @@
 cask "wifi-lanes" do
-  version "1.0"
-  sha256 "08020b9c862a032ff2de9a45c9aad007bbb0b3711f6f6e4dc8784ccb0c8761b0"
+  version "1.1"
+  sha256 "1805d883a8832535f3c11ff37e9ba2223054989733c11f5080d293c62dcc64dd"
 
   url "https://github.com/inaitlab/wifilanes/releases/download/v#{version}/WiFiLanes-#{version}.dmg"
   name "WiFi Lanes"
@@ -15,6 +15,7 @@ cask "wifi-lanes" do
   depends_on macos: :sonoma
 
   app "WiFi Lanes.app"
+  binary "#{appdir}/WiFi Lanes.app/Contents/Resources/wifi-lanes"
 
   zap trash: [
     "~/Library/Preferences/io.github.inaitlab.wifilanes.plist",
