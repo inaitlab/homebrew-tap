@@ -1,6 +1,6 @@
 cask "wifi-lanes" do
-  version "1.1"
-  sha256 "1805d883a8832535f3c11ff37e9ba2223054989733c11f5080d293c62dcc64dd"
+  version "1.1.1"
+  sha256 "d5f877aaa4a995b498e294ffbf94c817f397cc95f90c50b98a899e377764dc9e"
 
   url "https://github.com/inaitlab/wifilanes/releases/download/v#{version}/WiFiLanes-#{version}.dmg"
   name "WiFi Lanes"
